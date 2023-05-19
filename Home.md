@@ -47,3 +47,11 @@ creator_id references users
 index on creator_id
 belongs_to creator
 
+rsvp
+|   column name    |data type|  details                   |
+|------------------|---------|----------------------------|
+|    id            |  bigint |not null                    |
+| user_id          |  bigint |not null, indexed, foreign key|
+|event_id          |  bigint |not null, indexed, foreign key|
+| created_at       |date-time|not null                    |
+| updated_at       |date-time|not null                    |
