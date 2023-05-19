@@ -55,3 +55,9 @@ rsvp
 |event_id          |  bigint |not null, indexed, foreign key|
 | created_at       |date-time|not null                    |
 | updated_at       |date-time|not null                    |
+
+user_id references users
+event_id references events
+index on [:event_id, :user_id], unique: true
+belongs_to events
+belongs_to users
