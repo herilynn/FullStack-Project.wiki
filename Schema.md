@@ -3,7 +3,7 @@ Schema
 users
 |   column name    |data type|  details                   |
 |------------------|---------|----------------------------|
-|    id            |  bigint |not null                    |
+|    id            |  bigint |not null, primary keu       |
 | username         |  string |not null, indexed, unique   |
 |  email           | string  |not null, indexed, unique   |
 | password_digest  | string  |not null                    |
