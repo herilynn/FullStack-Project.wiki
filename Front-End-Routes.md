@@ -25,8 +25,8 @@
   + `map API`
   + `photos`
 
-+ /groups/groupId/edit
-  + edit form
++ `/groups/groupId/edit`
+  + `edit form`
 
-+ /users/userId
-  + user show page
++ `/users/userId`
+  + `user show page`
