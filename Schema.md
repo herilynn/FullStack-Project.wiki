@@ -20,12 +20,12 @@ users
 events
 |   column name    |data type|  details                   |
 |------------------|---------|----------------------------|
-|    id            |  bigint |not null                    |
-| event_name       |  string |not null, indexed, unique   |
-|event_details     | string  |not null                    |
-| creator_id       | integer |not null, indexed, foreign key|
-| created_at       |date-time|not null                    |
-| updated_at       |date-time|not null                    |
+|    `id`           |  bigint |not null                    |
+| `event_name`       |  string |not null, indexed, unique   |
+|`event_details`     | string  |not null                    |
+| `creator_id`       | integer |not null, indexed, foreign key|
+| `created_at`       |date-time|not null                    |
+| `updated_at`       |date-time|not null                    |
 
 creator_id references users
 index on creator_id
@@ -34,11 +34,11 @@ belongs_to creator
 rsvp
 |   column name    |data type|  details                   |
 |------------------|---------|----------------------------|
-|    id            |  bigint |not null                    |
-| user_id          |  bigint |not null, indexed, foreign key|
-|event_id          |  bigint |not null, indexed, foreign key|
-| created_at       |date-time|not null                    |
-| updated_at       |date-time|not null                    |
+|    `id`            |  bigint |not null                    |
+| `user_id`          |  bigint |not null, indexed, foreign key|
+|`event_id`          |  bigint |not null, indexed, foreign key|
+| `created_at`       |date-time|not null                    |
+| `updated_at`       |date-time|not null                    |
 
 user_id references users
 event_id references events
