@@ -11,11 +11,11 @@ users
 | created_at       |date-time|not null                    |
 | updated_at       |date-time|not null                    |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
-has_many own_events
-has_many events
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ `has_many own_events`
++ `has_many events`
 
 events
 |   column name    |data type|  details                   |
