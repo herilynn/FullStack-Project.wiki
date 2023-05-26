@@ -1,32 +1,32 @@
 + `/`
-  + `nav bar`
-  + `footer`
-  + `searchbar`
-  + `login button`
-  + `signup button`
+  + `NavBar`
+  + `Footer`
+  + `SearchBar`
+  + `LoginButton`
+  + `SignupButton`
 
 + `/login`
-  + `session form`
+  + `SessionForm`
 
 + `/signup`
-  + `session form`
+  + `SessionForm`
 
 + `/groups`
-  group info
+  GroupInfo
 
 + `/groups/new`
   + `group form`
 
 + `/groups/groupId`
-  + `group info`
-  + `join button`
-  + `share event`
-  + `members/attendees`
-  + `map API`
-  + `photos`
+  + `GroupInfo`
+  + `JoinButton`
+  + `ShareEvent`
+  + `Members/Attendees`
+  + `MapAPI`
+  + `Photos`
 
 + `/groups/groupId/edit`
-  + `edit form`
+  + `EditForm`
 
 + `/users/userId`
-  + `user show page`
+  + `UserShowPage`
